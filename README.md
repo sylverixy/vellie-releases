@@ -19,7 +19,7 @@
 
 ## What she does
 
-- **Talk to her.** Say "Hey Vellie" and ask anything. She understands lots of languages, even mixes like Hindi, Bengali and English in one sentence, and answers in the language you use.
+- **Talk to her.** Say "Hey Vellie" and ask anything. She understands lots of languages, even mixes like Hindi, Bengali and English in one sentence, and answers in English.
 - **Runs your PC.** Opens apps, manages windows and browser tabs, plays music and videos, sets reminders and timers, finds files, controls volume and brightness, and much more.
 - **Automations.** "Whenever I open Valorant, start game mode." "Tell me when my download finishes."
 - **Skips ads.** Presses Skip on YouTube ads the moment it appears, and mutes Spotify Free ads until your next song.
