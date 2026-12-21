@@ -38,7 +38,7 @@
 - Windows 10 or 11, 64-bit
 - A microphone (any headset or laptop mic works)
 - An internet connection
-- About 2 GB of free space
+- About 2 GB of free space (4 GB on PCs with an NVIDIA card, for the speech pack)
 
 No special graphics card needed. On a PC with an NVIDIA card she downloads a speech pack once (about 1.3 GB) so she hears you faster and more clearly.
 
