@@ -23,6 +23,10 @@
 - **Runs your PC.** Opens apps, manages windows and browser tabs, plays music and videos, sets reminders and timers, finds files, controls volume and brightness, and much more.
 - **Automations.** "Whenever I open Valorant, start game mode." "Tell me when my download finishes."
 - **Skips ads.** Presses Skip on YouTube ads the moment it appears, and mutes Spotify Free ads until your next song.
+- **On your phone.** Her own Android app (Pro): chat from anywhere, let her call you, find your phone, and use your PC from it.
+- **Study buddy.** Makes quizzes and flashcards from your own notes (PDF, Word, slides, photos of a page) and plans around your exam date.
+- **Visits friends.** Your Vellie can walk over to a friend's screen with a note and a little gift.
+- **Learns by watching.** Do a task once while she watches, and she can do it again.
 - **Remembers you.** What you tell her about yourself stays on your PC, so she gets more helpful over time.
 - **Always cute.** Outfits, moods and little animations while she works, without stealing your keyboard while you type.
 
@@ -46,10 +50,11 @@ No special graphics card needed. On a PC with an NVIDIA card she downloads a spe
 
 | | Free | Plus | Pro |
 |---|---|---|---|
-| All PC tools, automations and looks | ✓ | ✓ | ✓ |
-| Offline voice and listening | ✓ | ✓ | ✓ |
-| Brain | Your own free Groq key | No key needed, 400 thoughts a day | Smartest brain, 1,500 thoughts a day |
-| Cloud voice and research helpers | | | ✓ |
+| Everyday PC tools and all her looks | ✓ | ✓ | ✓ |
+| Offline voice, study mode and visits to friends | ✓ | ✓ | ✓ |
+| Thinking | 50 messages a day, with your own free Groq key | No key needed, about 1,000 quick thoughts a month | 2.5 times as much as Plus, and her smartest brain |
+| WhatsApp messages, PowerPoints, whole programs, background jobs | | ✓ | ✓ |
+| Vellie on your Android phone, looking after whole chats, a research team | | | ✓ |
 
 ## Updates
 
