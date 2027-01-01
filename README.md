@@ -21,9 +21,11 @@
 
 - **Talk to her.** Say "Hey Vellie" and ask anything. She understands lots of languages, even mixes like Hindi, Bengali and English in one sentence, and answers in English.
 - **Runs your PC.** Opens apps, manages windows and browser tabs, plays music and videos, sets reminders and timers, finds files, controls volume and brightness, and much more.
+- **Surfs the web by herself.** Give her a goal and she searches, opens several pages at once, presses and filters until she has it, in her own fast browser. No window in your way.
+- **Real research.** Ask a real question and she reads several websites at once, then shows you which ones the answer comes from.
 - **Automations.** "Whenever I open Valorant, start game mode." "Tell me when my download finishes."
 - **Skips ads.** Presses Skip on YouTube ads the moment it appears, and mutes Spotify Free ads until your next song.
-- **On your phone.** Her own Android app (Pro): chat from anywhere, let her call you, find your phone, and use your PC from it.
+- **On your phone.** Her own Android app (Pro): hold the power button and she peeks up over any app to listen. Chat from anywhere, let her call you, find your phone, and use your PC from it.
 - **Study buddy.** Makes quizzes and flashcards from your own notes (PDF, Word, slides, photos of a page) and plans around your exam date.
 - **Visits friends.** Your Vellie can walk over to a friend's screen with a note and a little gift.
 - **Learns by watching.** Do a task once while she watches, and she can do it again.
@@ -35,7 +37,7 @@
 1. Open the [latest release](https://github.com/sylverixy/vellie-releases/releases/latest).
 2. Download **`Vellie-Setup-<version>.exe`** and run it.
 3. If Windows says *"Windows protected your PC"*, click **More info**, then **Run anyway**. Vellie is new, so SmartScreen doesn't know her yet.
-4. The setup walks you through everything, including her free brain key (about 2 minutes).
+4. The setup walks you through everything. Log in with Google and your first week with Plus is free: no key and no payment details, and it ends by itself.
 
 ### What you need
 
@@ -52,7 +54,7 @@ No special graphics card needed. On a PC with an NVIDIA card she downloads a spe
 |---|---|---|---|
 | Everyday PC tools and all her looks | ✓ | ✓ | ✓ |
 | Offline voice, study mode and visits to friends | ✓ | ✓ | ✓ |
-| Thinking | 50 messages a day, with your own free Groq key | No key needed, about 1,000 quick thoughts a month | 2.5 times as much as Plus, and her smartest brain |
+| Thinking | After your free week: 50 messages a day, with your own free Groq key | No key needed, about 1,000 quick thoughts a month | 2.5 times as much as Plus, and her smartest brain |
 | WhatsApp messages, PowerPoints, whole programs, background jobs | | ✓ | ✓ |
 | Vellie on your Android phone, looking after whole chats, a research team | | | ✓ |
 
@@ -69,7 +71,7 @@ Every update is digitally signed, and installed copies refuse any update that is
 
 ## Not open source
 
-Vellie is proprietary software. © 2026 the Vellie team. All rights reserved.
+Vellie is proprietary software. © 2026-2027 the Vellie team. All rights reserved.
 This repository hosts only Vellie's installers and the automatic updates that installed copies download. No source code is published here,
 and nothing in this repository grants any licence to copy, modify, redistribute or reverse-engineer Vellie. Use of Vellie is governed by
 the Terms shown during setup. See [LICENSE](LICENSE).
